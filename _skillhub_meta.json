@@ -1,0 +1,12 @@
+{
+  "slug": "delivery-no-pseudoblock",
+  "name": "delivery-no-pseudoblock",
+  "version": "1.0.0",
+  "installedAt": 1793591600953,
+  "source": "skillhub",
+  "namespace": "user_6f47e228",
+  "canonicalName": "@user_6f47e228/delivery-no-pseudoblock",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}
